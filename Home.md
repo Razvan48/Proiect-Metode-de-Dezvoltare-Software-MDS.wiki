@@ -10,7 +10,7 @@ User Stories <br>
 <br>
 <br>
 
-1. Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute in timp. <br>
+1. Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute de-a lungul timpului. <br>
 2. Ca jucator, vreau sa pot personaliza layout-ul nivelurilor intr-o maniera usoara. <br>
 3. Ca jucator, vreau sa pot personaliza aspectul caracterului pe care il controlez. <br>
 4. Ca designer de nivel, vreau sa pot crea usor o modificatie asupra layout-ului, pe care ulterior sa o incarc in joc. <br>

@@ -2,7 +2,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 
 <br>
 
-# User Stories
+## User Stories
 
 1. Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute de-a lungul timpului.
 2. Ca jucator, vreau sa pot personaliza layout-ul nivelurilor intr-o maniera usoara.
@@ -15,3 +15,5 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 9. 
 10. 
 
+## Backlog
+[Link](https://github.com/users/Razvan48/projects/2)

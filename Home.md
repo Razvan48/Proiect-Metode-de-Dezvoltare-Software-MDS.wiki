@@ -9,7 +9,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 3. Ca jucator, vreau sa pot personaliza aspectul caracterului pe care il controlez.
 4. Ca designer de nivel, vreau sa pot crea usor o modificatie asupra layout-ului, pe care ulterior sa o incarc in joc.
 5. Ca jucator, vreau sa pot seta dificultatea unei runde, acest lucru afectand atat performanta inamicilor, cat si scorul final ce poate fi obtinut.
-6. 
+6. Ca designer, vreau sa pot adauga texturi/animatii noi si sa le pot modifica pe cele existente.
 7. 
 8. 
 9. 

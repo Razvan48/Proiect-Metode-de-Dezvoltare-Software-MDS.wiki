@@ -12,7 +12,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 6. Ca designer, vreau sa pot adauga texturi/animatii noi si sa le pot modifica pe cele existente.
 7. Ca jucator, vreau sa primesc feedback sub forma de animatii din partea jocului in urma actiunilor mele.
 8. Ca jucator, vreau sa pot lua decizii ce afecteaza in mod direct desfasurarea jocului.
-9. 
+9. Ca jucator, vreau sa pot colecta pickup-uri care sa imi dea abilitati suplimentare in timpul nivelului.
 10. 
 
 ## Backlog

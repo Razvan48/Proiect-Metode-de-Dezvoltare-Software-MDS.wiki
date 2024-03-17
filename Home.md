@@ -17,7 +17,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 
 Altele?
 - Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
-- Ca jucator, vreau să pot personaliza setările de control
+- Ca jucator, vreau să pot personaliza setările de control.
 - la 10. + salvare automata?
 
 ## Backlog

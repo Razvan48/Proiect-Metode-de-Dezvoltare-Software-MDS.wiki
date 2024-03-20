@@ -62,4 +62,4 @@ EPIC - Configurare mediu de lucru
     - instalare git hooks
       - post-checkout hook
       - pre-commit hook
-    - rularea fisierului premake
+    - rularea fisierului .lua folosind premake5

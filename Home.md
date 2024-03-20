@@ -40,10 +40,26 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
   - Sistem adauga si modificare resurse: animatii si texturi.
   - Personalizare keybindings
 
-- EPIC - Configurare GIT Repository
-
 - EPIC - Teste automate
+  - asd
 
-- EPIC - Configurare dependente librarii
-
-- EPIC - 
+EPIC - Configurare mediu de lucru
+  - Configurare GIT Repository
+    - Creare submodule in Github
+    - Creare git hooks: post-checkout
+    - Creare pull_request_template.md
+    - Creare ISSUE_TEMPLATE
+    - Creare Github Workflow
+  - Configurare Build System
+    - Configurare Premake
+      - Creare workspace
+      - Creare configuratii: Debug + Release
+      - Creare librarie statica GLFW
+      - Creare librarie statica glad
+      - Creare executabil principal
+      - Creare librarie dinamica pentru unit tests
+  - Script automat pentru a genera local configuratia proiectului
+    - instalare git hooks
+      - post-checkout hook
+      - pre-commit hook
+    - rularea fisierului premake

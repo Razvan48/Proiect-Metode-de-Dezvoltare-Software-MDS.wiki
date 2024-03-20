@@ -24,13 +24,14 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - EPIC - Functionalitati generale
   - Sistem de istoric
   - Sistem de scor
-  - Ca jucator, vreau sa pot seta dificultatea unei runde, acest lucru afectand atat performanta inamicilor, cat si scorul final ce poate fi obtinut.
-  - Ca jucator, vreau sa primesc feedback sub forma de animatii din partea jocului in urma actiunilor mele.
-  - Ca jucator, vreau sa pot lua decizii ce afecteaza in mod direct desfasurarea jocului.
-  - Ca jucator, vreau sa pot colecta pickup-uri care sa imi dea abilitati suplimentare in timpul nivelului.
-  - Ca jucator, vreau ca progresul din cadrul nivelului sa ramana salvat la inchiderea aplicatiei sau la revenirea in meniul principal.
-  - Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
-  - Ca jucator, vreau sa existe un sistem de salvare automata si salvare manuala.
+  - Setare dificultate
+  - Responsiveness sub forma de animatii
+  - Influenta directa a jucatorului asupra desfasurarii jocului
+  - Pickup-uri ce ofera jucatorului abilitati
+  - Sistem de pauza joc
+  - Tutorial controale si mecanici joc
+  - Sistem salvare manuala
+  - Sistem salvare automata
 
 - EPIC - Functionalitati design
   - Ca jucator, vreau sa pot personaliza layout-ul nivelurilor intr-o maniera usoara.

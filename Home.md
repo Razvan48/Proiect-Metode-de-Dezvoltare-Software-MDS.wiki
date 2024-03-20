@@ -22,7 +22,8 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 [Link](https://github.com/users/Razvan48/projects/2)
 
 - EPIC - Functionalitati generale
-  - Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute de-a lungul timpului.
+  - Sistem de istoric
+  - Sistem de scor
   - Ca jucator, vreau sa pot seta dificultatea unei runde, acest lucru afectand atat performanta inamicilor, cat si scorul final ce poate fi obtinut.
   - Ca jucator, vreau sa primesc feedback sub forma de animatii din partea jocului in urma actiunilor mele.
   - Ca jucator, vreau sa pot lua decizii ce afecteaza in mod direct desfasurarea jocului.

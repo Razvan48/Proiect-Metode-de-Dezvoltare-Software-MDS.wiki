@@ -14,11 +14,19 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 8. Ca jucator, vreau sa pot lua decizii ce afecteaza in mod direct desfasurarea jocului.
 9. Ca jucator, vreau sa pot colecta pickup-uri care sa imi dea abilitati suplimentare in timpul nivelului.
 10. Ca jucator, vreau ca progresul din cadrul nivelului sa ramana salvat la inchiderea aplicatiei sau la revenirea in meniul principal.
-
-Altele?
-- Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
-- Ca jucator, vreau să pot personaliza setările de control.
-- la 10. + salvare automata?
+11. Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
+12. Ca jucator, vreau să pot personaliza setările de control.
+13. Ca jucator, vreau sa existe un sistem de salvare automata si salvare manuala.
 
 ## Backlog
 [Link](https://github.com/users/Razvan48/projects/2)
+
+- EPIC - Functionalitati generale
+
+- EPIC - Configurare GIT Repository
+
+- EPIC - Teste automate
+
+- EPIC - Configurare dependente librarii
+
+- EPIC - 

@@ -41,7 +41,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Personalizare keybindings
 
 ### EPIC - Teste automate
-- asd
+- TODO
 
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository

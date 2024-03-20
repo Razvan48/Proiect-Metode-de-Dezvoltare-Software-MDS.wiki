@@ -34,11 +34,11 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
   - Sistem salvare automata
 
 - EPIC - Functionalitati design
-  - Ca jucator, vreau sa pot personaliza layout-ul nivelurilor intr-o maniera usoara.
-  - Ca jucator, vreau sa pot personaliza aspectul caracterului pe care il controlez.
-  - Ca designer de nivel, vreau sa pot crea usor o modificatie asupra layout-ului, pe care ulterior sa o incarc in joc.
-  - Ca designer, vreau sa pot adauga texturi/animatii noi si sa le pot modifica pe cele existente.
-  - Ca jucator, vreau să pot personaliza setările de control.
+  - Sistem design layout nivel
+  - Design skin jucator
+  - Modificare layout nivel
+  - Sistem adauga si modificare resurse: animatii si texturi.
+  - Personalizare keybindings
 
 - EPIC - Configurare GIT Repository
 

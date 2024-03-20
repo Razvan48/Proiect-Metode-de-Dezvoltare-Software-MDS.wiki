@@ -21,45 +21,45 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 ## Backlog
 [Link](https://github.com/users/Razvan48/projects/2)
 
-- EPIC - Functionalitati generale
-  - Sistem de istoric
-  - Sistem de scor
-  - Setare dificultate
-  - Responsiveness sub forma de animatii
-  - Influenta directa a jucatorului asupra desfasurarii jocului
-  - Pickup-uri ce ofera jucatorului abilitati
-  - Sistem de pauza joc
-  - Tutorial controale si mecanici joc
-  - Sistem salvare manuala
-  - Sistem salvare automata
+### EPIC - Functionalitati generale
+- Sistem de istoric
+- Sistem de scor
+- Setare dificultate
+- Responsiveness sub forma de animatii
+- Influenta directa a jucatorului asupra desfasurarii jocului
+- Pickup-uri ce ofera jucatorului abilitati
+- Sistem de pauza joc
+- Tutorial controale si mecanici joc
+- Sistem salvare manuala
+- Sistem salvare automata
 
-- EPIC - Functionalitati design
-  - Sistem design layout nivel
-  - Design skin jucator
-  - Modificare layout nivel
-  - Sistem adauga si modificare resurse: animatii si texturi.
-  - Personalizare keybindings
+### EPIC - Functionalitati design
+- Sistem design layout nivel
+- Design skin jucator
+- Modificare layout nivel
+- Sistem adauga si modificare resurse: animatii si texturi.
+- Personalizare keybindings
 
-- EPIC - Teste automate
-  - asd
+### EPIC - Teste automate
+- asd
 
-EPIC - Configurare mediu de lucru
-  - Configurare GIT Repository
-    - Creare submodule in Github
-    - Creare git hooks: post-checkout
-    - Creare pull_request_template.md
-    - Creare ISSUE_TEMPLATE
-    - Creare Github Workflow
-  - Configurare Build System
-    - Configurare Premake
-      - Creare workspace
-      - Creare configuratii: Debug + Release
-      - Creare librarie statica GLFW
-      - Creare librarie statica glad
-      - Creare executabil principal
-      - Creare librarie dinamica pentru unit tests
-  - Script automat pentru a genera local configuratia proiectului
-    - instalare git hooks
-      - post-checkout hook
-      - pre-commit hook
-    - rularea fisierului .lua folosind premake5
+### EPIC - Configurare mediu de lucru
+- Configurare GIT Repository
+  - Creare submodule in Github
+  - Creare git hooks: post-checkout
+  - Creare pull_request_template.md
+  - Creare ISSUE_TEMPLATE
+  - Creare Github Workflow
+- Configurare Build System
+  - Configurare Premake
+    - Creare workspace
+    - Creare configuratii: Debug + Release
+    - Creare librarie statica GLFW
+    - Creare librarie statica glad
+    - Creare executabil principal
+    - Creare librarie dinamica pentru unit tests
+- Script automat pentru a genera local configuratia proiectului
+  - instalare git hooks
+    - post-checkout hook
+    - pre-commit hook
+  - rularea fisierului .lua folosind premake5

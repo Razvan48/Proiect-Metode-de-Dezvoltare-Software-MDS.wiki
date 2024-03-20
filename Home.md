@@ -41,14 +41,23 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Personalizare keybindings
 
 ### EPIC - Teste automate
-- TODO
+- Integrare Microsoft Unit Testing Framework for C++
+- Testare incarcare texturi
+- Testare incarcare shaders
 
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository
   - Creare submodule in Github
   - Creare git hooks: post-checkout
   - Creare pull_request_template.md
+  - Creare Labels pentru diferite tiprui de ISSUES
+    - crash
+    - visual-bug
+    - crash
   - Creare ISSUE_TEMPLATE
+    - template pentru crash
+    - template pentru dev-bug
+    - template pentru visual-bug
   - Creare Github Workflow
 - Configurare Build System
   - Configurare Premake

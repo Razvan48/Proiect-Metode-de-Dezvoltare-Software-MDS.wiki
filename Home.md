@@ -48,7 +48,10 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository
   - Creare submodule in Github
-  - Creare git hooks: post-checkout
+    - glfw
+    - glm
+  - Creare git hooks
+    - post-checkout
   - Creare pull_request_template.md
   - Creare Labels pentru diferite tiprui de ISSUES
     - crash
@@ -59,6 +62,21 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
     - template pentru dev-bug
     - template pentru visual-bug
   - Creare Github Workflow
+    - Configure CI/CD pipeline using Windows GitHub-hosted runners
+    - Clone Git Repository
+    - Add MSBuild to PATH
+    - Add VSTest.console.exe to PATH
+    - Install 7zip
+    - Setup project
+    - Build project
+    - Install Mesa to simulate OpenGL on CPU
+    - Run Unit Tests
+    - Publish Test Results
+    - Move artifacts to Release Folder
+    - Set Tag Name
+    - Add tag to folder name
+    - Archive Release
+    - Release latest stable version
 - Configurare Build System
   - Configurare Premake
     - Creare workspace

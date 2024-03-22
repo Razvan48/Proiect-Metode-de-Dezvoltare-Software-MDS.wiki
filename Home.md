@@ -47,6 +47,8 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository
+  - Creare fisier .gitignore
+    - ** TODO **
   - Creare submodule in Github
     - glfw
     - glm

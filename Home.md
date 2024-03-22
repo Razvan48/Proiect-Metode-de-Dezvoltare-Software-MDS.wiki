@@ -52,6 +52,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
     - glm
   - Creare git hooks
     - post-checkout
+    - post-merge
   - Creare pull_request_template.md
   - Creare Labels pentru diferite tiprui de ISSUES
     - crash

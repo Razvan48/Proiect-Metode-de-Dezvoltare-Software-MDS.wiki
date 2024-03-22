@@ -89,5 +89,6 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Script automat pentru a genera local configuratia proiectului
   - instalare git hooks
     - post-checkout hook
+    - post-merge hook
     - pre-commit hook *** TODO ***
   - rularea fisierului .lua folosind premake5

@@ -44,14 +44,16 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Integrare Microsoft Unit Testing Framework for C++
 - Testare incarcare texturi
 - Testare incarcare shaders
+- Testare incarcare fonts **TODO**
 
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository
   - Creare fisier .gitignore
-    - ** TODO **
+    - **TODO**
   - Creare submodule in Github
     - glfw
     - glm
+    - freetype
   - Creare git hooks
     - post-checkout
     - post-merge
@@ -86,6 +88,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
     - Creare configuratii: Debug + Release
     - Creare librarie statica GLFW
     - Creare librarie statica glad
+    - Creare librarie statica freetype
     - Creare executabil principal
     - Creare librarie dinamica pentru unit tests
 - Script automat pentru a genera local configuratia proiectului

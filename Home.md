@@ -40,6 +40,22 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Sistem adauga si modificare resurse: animatii si texturi.
 - Personalizare keybindings
 
+### EPIC - Core
+- Window Manager
+  - Setup GLFW
+  - Setup GLAD
+- Rendering
+  - Sprite Renderer
+  - Text Renderer
+- Resource Manager
+  - Texture
+  - Shader
+  - Font
+  - Flipbook
+- Input
+- Game
+- Global Clock
+
 ### EPIC - Teste automate
 - Integrare Microsoft Unit Testing Framework for C++
 - Testare incarcare texturi

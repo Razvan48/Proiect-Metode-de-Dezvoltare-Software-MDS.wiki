@@ -61,6 +61,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Testare incarcare texturi
 - Testare incarcare shaders
 - Testare incarcare fonts **TODO**
+- Testare incarcare flipbook **TODO**
 
 ### EPIC - Configurare mediu de lucru
 - Configurare GIT Repository

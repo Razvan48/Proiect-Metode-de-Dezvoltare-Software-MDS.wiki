@@ -114,3 +114,10 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
     - post-merge hook
     - pre-commit hook *** TODO ***
   - rularea fisierului .lua folosind premake5
+
+## Diagrame
+### Sequence Diagram
+![Sequence Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/diag1.svg)
+
+### Class Diagram
+![Class Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/diag2.svg)

@@ -117,7 +117,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 
 ## Diagrame
 ### Sequence Diagram
-![Sequence Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/diag1.svg)
+![Sequence Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/SequenceDiagram.svg)
 
 ### Class Diagram
-![Class Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/diag2.svg)
+![Class Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/ClassDiagram.svg)

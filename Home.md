@@ -40,7 +40,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Sistem adauga si modificare resurse: animatii si texturi.
 - Personalizare keybindings
 
-### EPIC - Core
+### EPIC - Game Engine
 - Window Manager
   - Setup GLFW
   - Setup GLAD
@@ -56,10 +56,13 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
   - Input Handler
   - Input Component
   - config/input.ini -> custom key bindings
-- Game
-- Global Clock
 - Collision Manager
 - Camera
+- Global Clock
+- Game
+
+### EPIC - Entity
+**TODO**
 
 ### EPIC - Teste automate
 - Integrare Microsoft Unit Testing Framework for C++

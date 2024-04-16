@@ -44,17 +44,22 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Window Manager
   - Setup GLFW
   - Setup GLAD
-- Rendering
-  - Sprite Renderer
-  - Text Renderer
 - Resource Manager
   - Texture
   - Shader
   - Font
   - Flipbook
+- Rendering
+  - Sprite Renderer
+  - Text Renderer
 - Input
+  - Input Handler
+  - Input Component
+  - config/input.ini -> custom key bindings
 - Game
 - Global Clock
+- Collision Manager
+- Camera
 
 ### EPIC - Teste automate
 - Integrare Microsoft Unit Testing Framework for C++

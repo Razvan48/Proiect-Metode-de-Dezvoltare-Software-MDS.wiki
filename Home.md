@@ -62,7 +62,23 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Game
 
 ### EPIC - Entity
-**TODO**
+- Entity Class
+- Collidable Entity Class
+- Texturable Entity Class
+- Animated Entity Class
+- A.I. Entity Class
+- Health Armor Class
+- Wall Class
+- Bullet Class
+- Weapon Class
+- Button Class
+- Floor Class
+- Explosion Class
+- Human Class
+- Door Class
+- Player Class
+- Enemy Class
+
 
 ### EPIC - Teste automate
 - Integrare Microsoft Unit Testing Framework for C++

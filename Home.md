@@ -17,7 +17,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 11. Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
 12. Ca jucator, vreau să pot personaliza setările de control.
 13. Ca jucator, vreau sa existe un sistem de salvare automata si salvare manuala.
-14. TODO: sound
+14. Ca jucator, vreau sa primesc feedback auditiv in functie de actiunile pe care le realizez in joc.
 
 ## Backlog
 [Link](https://github.com/users/Razvan48/projects/2)

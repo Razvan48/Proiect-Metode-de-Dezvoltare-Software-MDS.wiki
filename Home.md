@@ -46,24 +46,6 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 - Camera
 - Global Clock
 
-### EPIC - Entity
-- Entity Class
-- Collidable Entity Class
-- Texturable Entity Class
-- Animated Entity Class
-- A.I. Entity Class
-- Health Armor Class
-- Wall Class
-- Bullet Class
-- Weapon Class
-- Button Class
-- Floor Class
-- Explosion Class
-- Human Class
-- Door Class
-- Player Class
-- Enemy Class
-
 ## Diagrame
 ### Sequence Diagram
 ![Sequence Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/SequenceDiagram.svg)

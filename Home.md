@@ -22,33 +22,19 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 ## Backlog
 [Link](https://github.com/users/Razvan48/projects/2)
 
-### EPIC - Functionalitati generale
-- Sistem de istoric
-- Sistem de scor
-- Setare dificultate
-- Responsiveness sub forma de animatii
-- Influenta directa a jucatorului asupra desfasurarii jocului
-- Pickup-uri ce ofera jucatorului abilitati
-- Sistem de pauza joc
-- Tutorial controale si mecanici joc
-- Sistem salvare manuala
-- Sistem salvare automata
-
-### EPIC - Functionalitati design
-- Sistem design layout nivel
-- Design skin jucator
-- Modificare layout nivel
-- Sistem adauga si modificare resurse: animatii si texturi.
-- Personalizare keybindings
-
-### EPIC - Game Engine
-- Collision Manager
-- Camera
-- Global Clock
-
 ## Diagrame
 ### Sequence Diagram
 ![Sequence Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/SequenceDiagram.svg)
 
 ### Class Diagram
 ![Class Diagram](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/blob/main/Diagrams/ClassDiagram.svg)
+
+## Chat GPT
+![chatGPT-01](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/d50e5172-998b-4b31-9b1f-20632b617703)
+![chatGPT-02](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/62752a39-168c-4b0f-a052-a85c1a8194a3)
+![chatGPT-03](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/8c6d47ed-3197-4d38-88ab-1017282fd0bd)
+![chatGPT-04](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/0936c030-2e4a-48cc-b986-fdfd37aff2ce)
+![chatGPT-05](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/99556f5f-3268-42c0-88b5-d1d17d145462)
+![chatGPT-06](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/b742cf62-3fd2-4d61-8e46-c497c762d639)
+![chatGPT-07](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/542a2db0-afc1-4d7e-a0e8-0a83c0f6d619)
+![chatGPT-08](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/4c44b68b-e49f-49f4-86f4-e2909a1b1c84)

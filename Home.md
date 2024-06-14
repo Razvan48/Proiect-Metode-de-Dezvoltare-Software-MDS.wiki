@@ -38,3 +38,6 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 ![chatGPT-06](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/b742cf62-3fd2-4d61-8e46-c497c762d639)
 ![chatGPT-07](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/542a2db0-afc1-4d7e-a0e8-0a83c0f6d619)
 ![chatGPT-08](https://github.com/Razvan48/Proiect-Metode-de-Dezvoltare-Software-MDS/assets/51950623/4c44b68b-e49f-49f4-86f4-e2909a1b1c84)
+
+### Demo
+[Link](https://www.youtube.com/watch?v=Z8xyivNPW1I) 

@@ -12,7 +12,7 @@ Proiect-Metode-de-Dezvoltare-Software-MDS
 6. Ca designer, vreau sa pot adauga texturi/animatii noi si sa le pot modifica pe cele existente.
 7. Ca jucator, vreau sa primesc feedback sub forma de animatii din partea jocului in urma actiunilor mele.
 8. Ca jucator, vreau sa pot lua decizii ce afecteaza in mod direct desfasurarea jocului.
-9. Ca jucator, vreau sa pot colecta pickup-uri care sa imi dea abilitati suplimentare in timpul nivelului.
+9. Ca jucator, vreau sa pot cumpara din shop pickup-uri care sa imi dea abilitati suplimentare in timpul nivelului.
 10. Ca jucator, vreau ca progresul din cadrul nivelului sa ramana salvat la inchiderea aplicatiei sau la revenirea in meniul principal.
 11. Ca jucator, vreau sa am acces la un tutorial pentru a invata mecanicile și controalele jocului.
 12. Ca jucator, vreau să pot personaliza setările de control.
